@@ -1,0 +1,540 @@
+{
+  "packages": [
+    {
+      "provider": "telkomsel",
+      "data": [
+        {
+          "id": "TLKM-NET-SKT01",
+          "package_name": "Internet Sakti 5GB",
+          "quota": "5 GB",
+          "validity": "7 Hari",
+          "price": 15000,
+          "description": "Kuota utama nasional di jaringan 4G/5G."
+        },
+        {
+          "id": "TLKM-NET-SKT02",
+          "package_name": "Internet Sakti 15GB",
+          "quota": "15 GB",
+          "validity": "30 Hari",
+          "price": 45000,
+          "description": "Kuota utama berlaku 24 jam nasional."
+        },
+        {
+          "id": "TLKM-NET-SKT03",
+          "package_name": "Internet Sakti 28GB",
+          "quota": "28 GB",
+          "validity": "30 Hari",
+          "price": 68000,
+          "description": "Kuota internet hemat bulanan terlaris."
+        },
+        {
+          "id": "TLKM-OMG-MED01",
+          "package_name": "OMG! Sosmed 30GB",
+          "quota": "30 GB",
+          "validity": "30 Hari",
+          "price": 95000,
+          "description": "Kuota utama 20GB + 10GB aplikasi sosmed favorit."
+        },
+        {
+          "id": "TLKM-OMG-NTN01",
+          "package_name": "OMG! Nonton 40GB",
+          "quota": "40 GB",
+          "validity": "30 Hari",
+          "price": 115000,
+          "description": "Kuota utama 25GB + 15GB streaming (YouTube, Maxstream, Disney+)."
+        },
+        {
+          "id": "TLKM-OMG-NTN02",
+          "package_name": "OMG! Nonton 65GB",
+          "quota": "65 GB",
+          "validity": "30 Hari",
+          "price": 165000,
+          "description": "Kuota super besar untuk marathon film dan series."
+        },
+        {
+          "id": "TLKM-CMB-SKT01",
+          "package_name": "Combo Sakti 15GB",
+          "quota": "15 GB",
+          "validity": "30 Hari",
+          "price": 62000,
+          "description": "Kuota 15GB + 150 Menit Nelpon + 400 SMS sesama Telkomsel."
+        },
+        {
+          "id": "TLKM-CMB-SKT02",
+          "package_name": "Combo Sakti 35GB",
+          "quota": "35 GB",
+          "validity": "30 Hari",
+          "price": 88000,
+          "description": "Paket lengkap internetan dan nelpon sepuasnya."
+        },
+        {
+          "id": "TLKM-GGX-FIT01",
+          "package_name": "GigaMax Fit 6GB",
+          "quota": "6 GB",
+          "validity": "30 Hari",
+          "price": 25000,
+          "description": "Kuota utama 1GB + 5GB kuota nonton premium."
+        },
+        {
+          "id": "TLKM-GGX-PRO01",
+          "package_name": "GigaMax Pro 15GB",
+          "quota": "15 GB",
+          "validity": "30 Hari",
+          "price": 55000,
+          "description": "Termasuk langganan premium Vidio dan Viu."
+        },
+        {
+          "id": "TLKM-FLS-HRN01",
+          "package_name": "Harian Flash 1GB",
+          "quota": "1 GB",
+          "validity": "1 Hari",
+          "price": 6000,
+          "description": "Kuota darurat 24 jam kecepatan penuh."
+        },
+        {
+          "id": "TLKM-JMB-ULT01",
+          "package_name": "Ultra Jumbo 100GB",
+          "quota": "100 GB",
+          "validity": "30 Hari",
+          "price": 250000,
+          "description": "Kuota tanpa batas untuk kebutuhan kerja atau tethering rumah."
+        }
+      ],
+      "id": "KAvbWM71MFM"
+    },
+    {
+      "provider": "im3",
+      "data": [
+        {
+          "id": "ISAT-FRD-HRN01",
+          "package_name": "Freedom Internet 2GB",
+          "quota": "2 GB",
+          "validity": "1 Hari",
+          "price": 5000,
+          "description": "Kuota internet utama 1 hari, pas untuk harian."
+        },
+        {
+          "id": "ISAT-FRD-HRN02",
+          "package_name": "Freedom Internet 5GB",
+          "quota": "5 GB",
+          "validity": "5 Hari",
+          "price": 15000,
+          "description": "Kuota internet full 24 jam, bebas khawatir."
+        },
+        {
+          "id": "ISAT-FRD-BLN01",
+          "package_name": "Freedom Internet 9GB",
+          "quota": "9 GB",
+          "validity": "30 Hari",
+          "price": 35000,
+          "description": "Kuota utama murni tanpa pembagian dengan Pulsa Safe."
+        },
+        {
+          "id": "ISAT-FRD-BLN02",
+          "package_name": "Freedom Internet 18GB",
+          "quota": "18 GB",
+          "validity": "30 Hari",
+          "price": 55000,
+          "description": "Internetan lancar sebulan penuh bebas pulsa jebol."
+        },
+        {
+          "id": "ISAT-FRD-BLN03",
+          "package_name": "Freedom Internet 28GB",
+          "quota": "28 GB",
+          "validity": "30 Hari",
+          "price": 75000,
+          "description": "Pilihan utama pengguna aktif IM3."
+        },
+        {
+          "id": "ISAT-FRD-BLN04",
+          "package_name": "Freedom Internet 44GB",
+          "quota": "44 GB",
+          "validity": "30 Hari",
+          "price": 100000,
+          "description": "Kuota besar untuk download dan gaming sepuasnya."
+        },
+        {
+          "id": "ISAT-FRD-ULT01",
+          "package_name": "Freedom Internet 100GB",
+          "quota": "100 GB",
+          "validity": "30 Hari",
+          "price": 150000,
+          "description": "Super kuota murni tanpa syarat untuk content creator."
+        },
+        {
+          "id": "ISAT-CMB-BLN01",
+          "package_name": "Freedom Combo 20GB",
+          "quota": "20 GB",
+          "validity": "30 Hari",
+          "price": 60000,
+          "description": "Kuota 20GB + Kuota Malam + Gratis Nelpon semua operator."
+        },
+        {
+          "id": "ISAT-CMB-BLN02",
+          "package_name": "Freedom Combo 40GB",
+          "quota": "40 GB",
+          "validity": "30 Hari",
+          "price": 90000,
+          "description": "Kuota Utama 26GB + Kuota Lokal 14GB + Nelpon Puas."
+        },
+        {
+          "id": "ISAT-FRU-APP01",
+          "package_name": "Freedom U 7GB",
+          "quota": "7 GB",
+          "validity": "30 Hari",
+          "price": 45000,
+          "description": "Kuota Utama 2GB + 5GB Kuota Aplikasi (WA, Line, Zoom)."
+        },
+        {
+          "id": "ISAT-FRU-APP02",
+          "package_name": "Freedom U 20GB",
+          "quota": "20 GB",
+          "validity": "30 Hari",
+          "price": 80000,
+          "description": "Kuota Utama 5GB + 15GB khusus aplikasi hiburan & kerja."
+        },
+        {
+          "id": "ISAT-YLW-HRN01",
+          "package_name": "Yellow 1GB",
+          "quota": "1 GB",
+          "validity": "1 Hari",
+          "price": 3500,
+          "description": "Paket paling murah untuk kebutuhan mendesak."
+        }
+      ],
+      "id": "WXh5DYFcUzg"
+    },
+    {
+      "provider": "xl",
+      "data": [
+        {
+          "id": "XL-FLX-SIZE-S",
+          "package_name": "Xtra Combo Flex S",
+          "quota": "5 GB",
+          "validity": "30 Hari",
+          "price": 25000,
+          "description": "Kuota flexi bulanan paling ekonomis."
+        },
+        {
+          "id": "XL-FLX-SIZE-M",
+          "package_name": "Xtra Combo Flex M",
+          "quota": "14 GB",
+          "validity": "30 Hari",
+          "price": 42000,
+          "description": "Kuota utama 14GB, gratis pilih bonus di aplikasi MyXL."
+        },
+        {
+          "id": "XL-FLX-SIZE-L",
+          "package_name": "Xtra Combo Flex L",
+          "quota": "26 GB",
+          "validity": "30 Hari",
+          "price": 65000,
+          "description": "Kuota utama melimpah dengan jaminan jaringan luas."
+        },
+        {
+          "id": "XL-FLX-SIZE-XL",
+          "package_name": "Xtra Combo Flex XL",
+          "quota": "44 GB",
+          "validity": "30 Hari",
+          "price": 92000,
+          "description": "Bebas pilih bonus kuota malam atau kuota sosmed."
+        },
+        {
+          "id": "XL-FLX-SIZE-XXL",
+          "package_name": "Xtra Combo Flex XXL",
+          "quota": "72 GB",
+          "validity": "30 Hari",
+          "price": 130000,
+          "description": "Kuota jumbo bulanan cocok untuk streaming HD tanpa putus."
+        },
+        {
+          "id": "XL-VIP-BLN01",
+          "package_name": "Xtra Combo VIP 10GB",
+          "quota": "10 GB",
+          "validity": "30 Hari",
+          "price": 55000,
+          "description": "Dengan benefit jaringan VIP, kuota anti hangus."
+        },
+        {
+          "id": "XL-VIP-BLN02",
+          "package_name": "Xtra Combo VIP 20GB",
+          "quota": "20 GB",
+          "validity": "30 Hari",
+          "price": 85000,
+          "description": "Prioritas jaringan utama internet lebih cepat."
+        },
+        {
+          "id": "XL-VIP-BLN03",
+          "package_name": "Xtra Combo VIP 40GB",
+          "quota": "40 GB",
+          "validity": "30 Hari",
+          "price": 135000,
+          "description": "Prioritas jaringan tertinggi dan streaming tanpa buffering."
+        },
+        {
+          "id": "XL-ADD-YTB01",
+          "package_name": "Xtra Kuota YouTube",
+          "quota": "5 GB",
+          "validity": "7 Hari",
+          "price": 12000,
+          "description": "Add-on kuota khusus untuk aplikasi YouTube."
+        },
+        {
+          "id": "XL-ADD-TKT01",
+          "package_name": "Xtra Kuota TikTok",
+          "quota": "5 GB",
+          "validity": "7 Hari",
+          "price": 12000,
+          "description": "Add-on kuota khusus untuk aplikasi TikTok."
+        },
+        {
+          "id": "XL-AKR-FAM01",
+          "package_name": "Akrab S 20GB",
+          "quota": "20 GB",
+          "validity": "30 Hari",
+          "price": 55000,
+          "description": "Kuota keluarga bisa dibagi untuk 2 anggota."
+        },
+        {
+          "id": "XL-AKR-FAM02",
+          "package_name": "Akrab M 45GB",
+          "quota": "45 GB",
+          "validity": "30 Hari",
+          "price": 95000,
+          "description": "Kuota keluarga besar bisa dibagi untuk 2 anggota."
+        }
+      ],
+      "id": "CztbWEMl0UU"
+    },
+    {
+      "provider": "tri",
+      "data": [
+        {
+          "id": "TREE-HPY-HRN01",
+          "package_name": "Happy 2GB",
+          "quota": "2 GB",
+          "validity": "1 Hari",
+          "price": 4000,
+          "description": "Kuota harian full 24 jam harga receh."
+        },
+        {
+          "id": "TREE-HPY-HRN02",
+          "package_name": "Happy 6GB",
+          "quota": "6 GB",
+          "validity": "5 Hari",
+          "price": 12000,
+          "description": "Paket mingguan pas untuk kantong pelajar."
+        },
+        {
+          "id": "TREE-HPY-BLN01",
+          "package_name": "Happy 12GB",
+          "quota": "12 GB",
+          "validity": "30 Hari",
+          "price": 32000,
+          "description": "Kuota full tanpa pembagian siang dan malam."
+        },
+        {
+          "id": "TREE-HPY-BLN02",
+          "package_name": "Happy 18GB",
+          "quota": "18 GB",
+          "validity": "30 Hari",
+          "price": 45000,
+          "description": "Bebas internetan sebulan penuh jaringan Happy."
+        },
+        {
+          "id": "TREE-HPY-BLN03",
+          "package_name": "Happy 30GB",
+          "quota": "30 GB",
+          "validity": "30 Hari",
+          "price": 60000,
+          "description": "Kuota murni 30GB berlaku nasional 24 jam."
+        },
+        {
+          "id": "TREE-AON-PER01",
+          "package_name": "AlwaysOn 3GB",
+          "quota": "3 GB",
+          "validity": "Masa Aktif",
+          "price": 18000,
+          "description": "Kuota aktif selamanya mengikuti masa aktif kartu."
+        },
+        {
+          "id": "TREE-AON-PER02",
+          "package_name": "AlwaysOn 6GB",
+          "quota": "6 GB",
+          "validity": "Masa Aktif",
+          "price": 31000,
+          "description": "Kuota anti hangus biarpun ganti bulan."
+        },
+        {
+          "id": "TREE-AON-PER03",
+          "package_name": "AlwaysOn 15GB",
+          "quota": "15 GB",
+          "validity": "Masa Aktif",
+          "price": 55000,
+          "description": "Pilihan terbaik untuk cadangan internet jangka panjang."
+        },
+        {
+          "id": "TREE-AON-PER04",
+          "package_name": "AlwaysOn 50GB",
+          "quota": "50 GB",
+          "validity": "Masa Aktif",
+          "price": 115000,
+          "description": "Kuota besar premium dengan masa aktif tanpa batas."
+        },
+        {
+          "id": "TREE-HOM-MOD01",
+          "package_name": "Kuota Home 117GB",
+          "quota": "117 GB",
+          "validity": "30 Hari",
+          "price": 125000,
+          "description": "Kuota Utama 17GB + Kuota Weekend 40GB + Kuota Malam 60GB."
+        },
+        {
+          "id": "TREE-HOM-MOD02",
+          "package_name": "Kuota Home 150GB",
+          "quota": "150 GB",
+          "validity": "30 Hari",
+          "price": 150000,
+          "description": "Paket andalan keluarga untuk modem rumah."
+        },
+        {
+          "id": "TREE-MIX-PAK01",
+          "package_name": "Mix Tri 5GB",
+          "quota": "5 GB",
+          "validity": "3 Hari",
+          "price": 10000,
+          "description": "Kombinasi kuota utama dan chatting."
+        }
+      ],
+      "id": "rvgWBNuh8xc"
+    },
+    {
+      "provider": "axis",
+      "data": [
+        {
+          "id": "AXIS-BRN-HRN01",
+          "package_name": "Bronet 24 Jam 1GB",
+          "quota": "1 GB",
+          "validity": "1 Hari",
+          "price": 4500,
+          "description": "Internet irit 24 jam full speed."
+        },
+        {
+          "id": "AXIS-BRN-HRN02",
+          "package_name": "Bronet 24 Jam 3GB",
+          "quota": "3 GB",
+          "validity": "3 Hari",
+          "price": 9900,
+          "description": "Paket irit tiga hari untuk tetap terhubung."
+        },
+        {
+          "id": "AXIS-BRN-HRN03",
+          "package_name": "Bronet 24 Jam 5GB",
+          "quota": "5 GB",
+          "validity": "7 Hari",
+          "price": 17500,
+          "description": "Kuota mingguan andalan anak muda."
+        },
+        {
+          "id": "AXIS-BRN-BLN01",
+          "package_name": "Bronet 24 Jam 10GB",
+          "quota": "10 GB",
+          "validity": "30 Hari",
+          "price": 38000,
+          "description": "Paket bulanan paling basic dan hemat."
+        },
+        {
+          "id": "AXIS-BRN-BLN02",
+          "package_name": "Bronet 24 Jam 20GB",
+          "quota": "20 GB",
+          "validity": "30 Hari",
+          "price": 55000,
+          "description": "Kuota utama murni bulanan anti ribet."
+        },
+        {
+          "id": "AXIS-OWS-GAM01",
+          "package_name": "OWSEM 16GB",
+          "quota": "16 GB",
+          "validity": "30 Hari",
+          "price": 43000,
+          "description": "3GB Utama + 3GB Malam + 5GB Sosmed + 5GB Game."
+        },
+        {
+          "id": "AXIS-OWS-GAM02",
+          "package_name": "OWSEM 24GB",
+          "quota": "24 GB",
+          "validity": "30 Hari",
+          "price": 54000,
+          "description": "4GB Utama + 4GB Malam + 8GB Sosmed + 8GB Game."
+        },
+        {
+          "id": "AXIS-OWS-GAM03",
+          "package_name": "OWSEM 40GB",
+          "quota": "40 GB",
+          "validity": "30 Hari",
+          "price": 68000,
+          "description": "Khusus gamers, bonus kuota Unlimited Games."
+        },
+        {
+          "id": "AXIS-OWS-GAM04",
+          "package_name": "OWSEM 64GB",
+          "quota": "64 GB",
+          "validity": "30 Hari",
+          "price": 89000,
+          "description": "Paket OWSEM terlengkap untuk streaming musik dan main game."
+        },
+        {
+          "id": "AXIS-WRN-HRN01",
+          "package_name": "Warnet 1GB",
+          "quota": "1 GB",
+          "validity": "1 Jam",
+          "price": 2000,
+          "description": "Kuota super ngebut durasi singkat 1 jam."
+        },
+        {
+          "id": "AXIS-WRN-HRN02",
+          "package_name": "Warnet 3GB",
+          "quota": "3 GB",
+          "validity": "3 Jam",
+          "price": 4000,
+          "description": "Kuota puas 3 jam buat download file besar."
+        },
+        {
+          "id": "AXIS-BST-MED01",
+          "package_name": "Boostr Sosmed 5GB",
+          "quota": "5 GB",
+          "validity": "7 Hari",
+          "price": 8500,
+          "description": "Khusus akses Instagram, TikTok, Facebook, dan Twitter."
+        }
+      ],
+      "id": "rkRkQwkyxQc"
+    }
+  ],
+  "users": [
+    {
+      "email": "admin@gmail.com",
+      "password": "iio",
+      "fullName": "Ali As Shuffi",
+      "nickname": "Fakhri Keren",
+      "handphone": "081234567890",
+      "gender": "Pria",
+      "address": "Jalan Mampang Prapatan, Mampang, Jakarta Selatan",
+      "id": "vR6XmNrs2cs"
+    }
+  ],
+  "transactions": [
+    {
+      "packageId": "TLKM-NET-SKT02",
+      "userId": "vR6XmNrs2cs",
+      "package_name": "Internet Sakti 15GB",
+      "quota": "15 GB",
+      "validity": "30 Hari",
+      "price": 45000,
+      "provider": "telkomsel",
+      "date": "26-5-2026 13:34",
+      "id": "65FoT7K9ELg"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
