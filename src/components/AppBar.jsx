@@ -14,13 +14,14 @@ import MenuItem from "@mui/material/MenuItem";
 import AdbIcon from "@mui/icons-material/Adb";
 import logo from "../assets/logo-img/Logo.png";
 import { Link, useNavigate } from "react-router-dom";
+import { useEffect } from "react";
+import { useState } from "react";
 
-const pages = ["Products", "Pricing", "Blog"];
 const settings = ["Profile", "Logout"];
 
 function ResponsiveAppBar() {
-	const [anchorElNav, setAnchorElNav] = React.useState(null);
-	const [anchorElUser, setAnchorElUser] = React.useState(null);
+	const [anchorElNav, setAnchorElNav] = useState(null);
+	const [anchorElUser, setAnchorElUser] = useState(null);
 	const navigate = useNavigate();
 
 	const handleOpenUserMenu = (event) => {
@@ -33,6 +34,7 @@ function ResponsiveAppBar() {
 			localStorage.removeItem("logged_user");
 			return window.location.replace("/");
 		}
+
 		return navigate("/profile");
 	};
 
@@ -51,9 +53,15 @@ function ResponsiveAppBar() {
 
 					{localStorage.getItem("logged_user") ? (
 						<Box sx={{ flexGrow: 0 }}>
-							<Tooltip title="Open settings">
-								<IconButton onClick={handleOpenUserMenu} sx={{ p: 0 }}>
-									<Avatar alt="Remy Sharp" src="/static/images/avatar/2.jpg" />
+							<Tooltip title="Anda">
+								<IconButton
+									onClick={handleOpenUserMenu}
+									className="rounded-circle">
+									<img
+										className="w-10 rounded-full"
+										src={`https://api.dicebear.com/9.x/bottts-neutral/svg?seed=${JSON.parse(localStorage.getItem("logged_user")).id}`}
+										alt="avatar"
+									/>
 								</IconButton>
 							</Tooltip>
 							<Menu
