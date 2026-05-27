@@ -521,6 +521,16 @@
 			"gender": "Perempuan",
 			"address": "Ueno District, Tokyo, Japan",
 			"id": "vR6XmNrs2cs"
+		},
+		{
+			"email": "akiyama@gmail.com",
+			"password": "123",
+			"fullName": "Akiyama Shun",
+			"nickname": "Forever4",
+			"handphone": "0897087111",
+			"gender": "Pria",
+			"address": "4567 Oak Lane\nKendra, Oak Street",
+			"id": "5rq2NiD6WTM"
 		}
 	],
 	"transactions": [
@@ -534,6 +544,28 @@
 			"provider": "telkomsel",
 			"date": "26-5-2026 13:34",
 			"id": "65FoT7K9ELg"
+		},
+		{
+			"packageId": "TLKM-NET-SKT02",
+			"userId": "vR6XmNrs2cs",
+			"package_name": "Internet Sakti 15GB",
+			"quota": "15 GB",
+			"validity": "30 Hari",
+			"price": 45000,
+			"provider": "telkomsel",
+			"date": "27-5-2026 8:43",
+			"id": "n7GeyLbQdRQ"
+		},
+		{
+			"packageId": "XL-FLX-SIZE-M",
+			"userId": "5rq2NiD6WTM",
+			"package_name": "Xtra Combo Flex M",
+			"quota": "14 GB",
+			"validity": "30 Hari",
+			"price": 42000,
+			"provider": "xl",
+			"date": "27-5-2026 13:18",
+			"id": "6IxI3Pdmp3Q"
 		}
 	],
 	"$schema": "./node_modules/json-server/schema.json"

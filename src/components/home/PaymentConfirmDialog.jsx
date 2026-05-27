@@ -19,7 +19,6 @@ export const PaymentConfirmDialog = ({
 	},
 	setOpenDialog,
 }) => {
-	console.log(selectedPackage);
 	return (
 		<>
 			<DialogTitle className="font-extrabold text-[#1F6F5F] text-xl border-b border-gray-100 pb-3">

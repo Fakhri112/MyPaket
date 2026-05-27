@@ -34,6 +34,15 @@ const EditUserDataDialog = ({
 						sx={styles.focusInput}
 					/>
 					<TextField
+						label="Nama Panggilan"
+						name="nickname"
+						fullWidth
+						required
+						value={editFormData.nickname}
+						onChange={handleInputChange}
+						sx={styles.focusInput}
+					/>
+					<TextField
 						label="Alamat Email"
 						name="email"
 						type="email"

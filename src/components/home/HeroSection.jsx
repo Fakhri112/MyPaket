@@ -78,7 +78,6 @@ export const HeroSection = ({
 											/>
 										</InputAdornment>
 									),
-									maxLength: 13,
 									inputMode: "numeric",
 								},
 							}}

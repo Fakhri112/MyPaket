@@ -26,8 +26,11 @@ export const useAuthRegister = () => {
 				body: JSON.stringify(formData),
 			});
 
+			const dataResponse = await response.json();
+
 			if (response.ok) {
 				const dataToSubmit = {
+					id: dataResponse.id,
 					email: formData.email,
 					password: formData.password,
 				};

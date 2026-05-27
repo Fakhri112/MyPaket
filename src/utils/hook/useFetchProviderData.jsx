@@ -8,7 +8,6 @@ export const useFetchProviderData = () => {
 			`http://localhost:3000/packages?provider=${providerDetected}`,
 		);
 		const providerData = await getData.json();
-		console.log(providerData);
 		setCurrentProviderData(providerData[0].data);
 	};
 

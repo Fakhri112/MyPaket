@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { Link, useNavigate } from "react-router-dom";
+import React, { useState, useEffect } from "react";
+import { useNavigate } from "react-router-dom";
 import { useTitle } from "../utils/hook/useTitle";
 import { RegisterComponent } from "../components/auth/RegisterComponent";
 import { useAuthRegister } from "../utils/hook/useAuthRegister";
@@ -13,12 +13,14 @@ function RegisterPage() {
 		handphone: "",
 		gender: "",
 		address: "",
-		transactionHistory: [],
 	});
-
 	const navigate = useNavigate();
-	const { loading, setLoading, createAccount } = useAuthRegister();
+	const { loading, createAccount } = useAuthRegister();
 	useTitle("Buat Akun - MyPaket");
+
+	useEffect(() => {
+		if (localStorage.getItem("logged_user")) return navigate("/");
+	}, []);
 
 	const handleChange = (e) => {
 		const { name, value } = e.target;
@@ -34,12 +36,16 @@ function RegisterPage() {
 	};
 
 	return (
-		<RegisterComponent
-			handleChange={handleChange}
-			handleSubmit={handleSubmit}
-			loading={loading}
-			formData={formData}
-		/>
+		<>
+			{!localStorage.getItem("logged_user") && (
+				<RegisterComponent
+					handleChange={handleChange}
+					handleSubmit={handleSubmit}
+					loading={loading}
+					formData={formData}
+				/>
+			)}
+		</>
 	);
 }
 

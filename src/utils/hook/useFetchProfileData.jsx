@@ -19,7 +19,6 @@ export function useFetchProfileData() {
 	useEffect(() => {
 		const loggedUserRaw = localStorage.getItem("logged_user");
 		if (!loggedUserRaw) return navigate("/");
-
 		const loggedUser = JSON.parse(loggedUserRaw);
 		const userId = loggedUser.id;
 
@@ -43,7 +42,7 @@ export function useFetchProfileData() {
 					: [];
 
 				setTransactionHistoryDatas(historyData);
-				setUserData(userDataRes[0] || null);
+				setUserData(userDataRes[0]);
 			} catch (err) {
 				console.error("Error di Custom Hook:", err);
 				setError(err.message);

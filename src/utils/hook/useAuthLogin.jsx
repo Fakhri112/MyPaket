@@ -6,7 +6,7 @@ export const useAuthLogin = () => {
 
 		const existingUsers = await checkResponse.json();
 
-		if (existingUsers.length <= 0 || existingUsers[0].password == password)
+		if (existingUsers.length <= 0 || existingUsers[0].password != password)
 			return alert("Email atau Password salah 😐");
 		const dataToSubmit = {
 			email,

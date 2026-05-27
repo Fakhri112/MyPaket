@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React, { useState } from "react";
 import { Box, Dialog } from "@mui/material";
 import { BenefitSection } from "../components/home/BenefitSection";
 import { FooterSection } from "../components/home/FooterSection";
@@ -31,9 +31,11 @@ function Home() {
 	const { currentProviderData, getProviderData } = useFetchProviderData();
 	useTitle("MyPaket");
 	const { sendTransaction } = usePayment();
+	const navigate = useNavigate();
 
 	const handlePhoneChange = (e) => {
 		const value = e.target.value.replace(/[^0-9]/g, "");
+		if (e.target.value.length > 13) return;
 		setPhoneNumber(value);
 		if (value.length >= 4) {
 			const prefix = value.substring(0, 4);

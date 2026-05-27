@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from "react";
-import { useLocation, useNavigate } from "react-router-dom";
+import { useLocation } from "react-router-dom";
 import ResponsiveAppBar from "../components/AppBar";
 import { ProfileHeader } from "../components/profile/ProfileHeader";
 import { useTitle } from "../utils/hook/useTitle";
@@ -40,6 +40,7 @@ function ProfilePage() {
 		const { name, value } = e.target;
 		setEditFormData((prev) => ({ ...prev, [name]: value }));
 	};
+
 	return (
 		<>
 			<ResponsiveAppBar />
